@@ -6,9 +6,9 @@ GitHub: https://github.com/krevingh/goodhope-produce
 Local path: C:\Users\krevi\OneDrive - MAK Insights\Projects\goodhope-produce\
 
 ## Site files
-index.html, ginger.html, turmeric.html, mandarins.html, goldenberry.html
+index.html, ginger.html, turmeric.html, mandarins.html, goldenberry.html, mangoes.html
 ginger-datasheet.pdf, turmeric-datasheet.pdf, mandarin-murcott-datasheet.pdf,
-mandarin-malvacea-datasheet.pdf, goldenberry-datasheet.pdf
+mandarin-malvacea-datasheet.pdf, goldenberry-datasheet.pdf, mango-datasheet.pdf
 privacy.html, 404.html, sitemap.xml, robots.txt
 
 ## Brand colors
@@ -41,10 +41,11 @@ Git commit format: "goodhope — description of change"
 3. Peruvian Mandarins (W. Murcott + Malvacea) — mandarins.html —
    mandarin-murcott-datasheet.pdf, mandarin-malvacea-datasheet.pdf
 4. Peruvian Goldenberry — goldenberry.html — goldenberry-datasheet.pdf
+5. Peruvian Mango (Kent) — mangoes.html — mango-datasheet.pdf (GHP-MAN-TS-001 v02; specs confirmed by Ivan 30 Dec 2026: Kent only, Piura/Casma/Moro, Oct–May season, 5.5 kg carton sizes 8–12, air only FCA/CPT Lima. Packing facility and US hot-water plant not yet selected — keep internal, do not publish). Photos in images/mango/ are Good Hope's own orchard photos from Ivan
 
 ## Certifications
 Ginger and Turmeric: Organic EU, Organic USDA, Canada Organic COR, GlobalG.A.P., GRASP
-Mandarins and Goldenberries: SENASA registration + phytosanitary certificate only —
+Mandarins, Goldenberries and Mangoes: SENASA registration + phytosanitary certificate only (mangoes to USA also USDA-APHIS hot-water treatment) —
 not organic, no GlobalG.A.P. or GRASP claims
 
 ## Target markets
