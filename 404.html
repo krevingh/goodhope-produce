@@ -53,7 +53,7 @@
   </ul>
 </main>
 <script>
-/* Box QR short links are uppercase (/Q/CA/, /Q/US/, /Q/EU/). Forward typed lowercase or slash-less versions. */
+/* Box QR short links are uppercase (/Q/CA/, /Q/US/, /Q/EU/; mango boxes /Q/MCA/, /Q/MUS/, /Q/MEU/). Forward typed lowercase or slash-less versions. */
 (function () { var p = location.pathname, m = p.match(/^\/q\/([a-z]+)\/?$/i);
   if (m && p !== '/Q/' + m[1].toUpperCase() + '/') location.replace('/Q/' + m[1].toUpperCase() + '/' + location.search); })();
 </script>

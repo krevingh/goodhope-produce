@@ -27,6 +27,8 @@ Each forwards to the home page with 9 tracking tags (utm_source=box, utm_content
 utm_id=box-xx-r1 = print run 1). Keep these folders forever: they are printed on boxes.
 To repoint a printed code, edit Q/<CODE>/index.html, never delete it. 404.html forwards
 lowercase /q/ca to /Q/CA/.
+Mango boxes (Dec 2026): /Q/MCA/, /Q/MUS/, /Q/MEU/ forward to mangoes.html with the same 9 tags
+(utm_campaign=mango-box-2027, utm_term=mango-kent, utm_id=mango-box-xx-r1 = print run 1). Same rules: keep forever.
 
 ## Fonts
 Cormorant Garamond, Lora, DM Sans
